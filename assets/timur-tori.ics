@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Timur and Tori//Wedding//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:timur-tori-20270814@invitation.local
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Свадьба Тимура и Тори
+DESCRIPTION:Место и время сбора гостей появят
+ ся на сайте ближе к свадьбе.
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Проверьте место и время встречи н
+ а сайте свадьбы Тимура и Тори.
+END:VALARM
+END:VEVENT
+END:VCALENDAR
